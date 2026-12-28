@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 const title = "Smoke Detector Restaurant Review";
 const limit = 180;
-const line = "One star: the chicken arrived cremated, the sauce was smoke, and I had to scream the review because nobody reads menus.";
+const line = "One star: the toast arrived cremated, the sauce was airborne, and management only noticed when I started screaming.";
 if (line.length > limit) throw new Error(title + " line too long: " + line.length + "/" + limit);
 if (line.trim() !== line || line.includes("\n") || !line) throw new Error("must be one unpadded line");
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
